@@ -94,7 +94,22 @@
     }
   ],
   "caseRepo": "https://github.com/zcqiand/postgresql-dba-book",
-  "caseRepos": [],
+  "caseRepos": [
+    {
+      "url": "https://github.com/zcqiand/lab-management-system-springboot",
+      "label": {
+        "en": "Lab management system — the PostgreSQL database behind it",
+        "zh": "实验室管理系统——其背后的 PostgreSQL 数据库"
+      }
+    },
+    {
+      "url": "https://github.com/zcqiand/saas-identity-platform-springboot",
+      "label": {
+        "en": "SaaS identity platform — the PostgreSQL database behind it",
+        "zh": "SaaS 身份认证平台——其背后的 PostgreSQL 数据库"
+      }
+    }
+  ],
   "videos": [],
   "mirrorOf": "zh-tw"
 }

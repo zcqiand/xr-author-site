@@ -27,7 +27,22 @@
     }
   ],
   "caseRepo": "https://github.com/zcqiand/spring-boot-book",
-  "caseRepos": [],
+  "caseRepos": [
+    {
+      "url": "https://github.com/zcqiand/lab-management-system-springboot",
+      "label": {
+        "en": "Lab management system — real multi-tenant project",
+        "zh": "实验室管理系统——真实多租户项目"
+      }
+    },
+    {
+      "url": "https://github.com/zcqiand/saas-identity-platform-springboot",
+      "label": {
+        "en": "SaaS identity platform — real production project",
+        "zh": "SaaS 身份认证平台——真实生产项目"
+      }
+    }
+  ],
   "videos": [],
   "mirrorOf": "zh-tw"
 }

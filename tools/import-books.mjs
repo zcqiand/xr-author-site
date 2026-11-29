@@ -250,7 +250,10 @@ for (const slug of twTouched) {
   if (!existsSync(p)) continue;
   const { fm, body } = parseFrontmatter(readFileSync(p, 'utf8'));
   fm.description = t(fm.description);
-  for (const r of fm.caseRepos || []) r.label = t(r.label);
+  for (const r of fm.caseRepos || []) {
+    if (typeof r.label === 'string') r.label = t(r.label);
+    else if (r.label?.zh) r.label.zh = t(r.label.zh); // {en,zh} 形态只转 zh 键
+  }
   for (const s of fm.sample || []) {
     s.heading = t(s.heading);
     s.code = t(s.code);

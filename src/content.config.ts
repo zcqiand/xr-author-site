@@ -54,8 +54,12 @@ const books = defineCollection({
     sample: z.array(sampleBlock).default([]),
     /** 案例库（GitHub 配套仓）与配套视频（矩阵推广接线，空=隐藏） */
     caseRepo: z.string().default(''),
-    /** 附加真实案例仓（url+label）——caseRepo 是代码清单总仓时，真正的案例项目列这里 */
-    caseRepos: z.array(z.object({ url: z.string(), label: z.string() })).default([]),
+    /** 附加真实案例仓（url+label）——caseRepo 是代码清单总仓时，真正的案例项目列这里。
+     *  label 可本地化：string 或 {en, zh, ja?}（ja 缺省回落 en） */
+    caseRepos: z.array(z.object({
+      url: z.string(),
+      label: z.union([z.string(), z.object({ en: z.string(), zh: z.string(), ja: z.string().optional() })]),
+    })).default([]),
     videos: z.array(z.object({ platform: z.string(), url: z.string(), title: z.string().optional() })).default([]),
   }),
 });

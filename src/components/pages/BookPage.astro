@@ -143,11 +143,16 @@ const jsonLd = faqSchema ? [bookSchema, faqSchema, personSchema] : [bookSchema, 
               </a>
             </li>
           )}
-          {d.caseRepos.map((r) => (
-            <li>
-              <a href={r.url} rel="noopener">{r.label}</a>
-            </li>
-          ))}
+          {d.caseRepos.map((r) => {
+            const lbl = typeof r.label === 'string'
+              ? r.label
+              : (lang === 'ja' ? (r.label.ja ?? r.label.en) : lang.startsWith('zh') ? r.label.zh : r.label.en);
+            return (
+              <li>
+                <a href={r.url} rel="noopener">{lbl}</a>
+              </li>
+            );
+          })}
           {d.videos.map((v) => (
             <li>
               <a href={v.url} rel="noopener">{v.title || ui.watchVideo}（{v.platform}）</a>

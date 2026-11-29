@@ -85,7 +85,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/claude-code-book"
+      "caseRepo": "https://github.com/zcqiand/claude-code-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-nextjs", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-nextjs", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "react",
@@ -124,7 +128,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/react-book"
+      "caseRepo": "https://github.com/zcqiand/react-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-react", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-react", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "codex",
@@ -163,7 +171,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/codex-book"
+      "caseRepo": "https://github.com/zcqiand/codex-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-nextjs", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-nextjs", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "nextjs",
@@ -202,7 +214,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/nextjs-book"
+      "caseRepo": "https://github.com/zcqiand/nextjs-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-nextjs", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-nextjs", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "spring-boot",
@@ -225,7 +241,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/spring-boot-book"
+      "caseRepo": "https://github.com/zcqiand/spring-boot-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-springboot", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-springboot", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "postgresql",
@@ -248,7 +268,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/postgresql-dba-book"
+      "caseRepo": "https://github.com/zcqiand/postgresql-dba-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-springboot", "label": { "en": "Lab management system — the PostgreSQL database behind it", "zh": "实验室管理系统——其背后的 PostgreSQL 数据库" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-springboot", "label": { "en": "SaaS identity platform — the PostgreSQL database behind it", "zh": "SaaS 身份认证平台——其背后的 PostgreSQL 数据库" } }
+      ]
     },
     {
       "slug": "ai-agents",
@@ -299,7 +323,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/vue-book"
+      "caseRepo": "https://github.com/zcqiand/vue-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-vue", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-vue", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "ruby",
@@ -368,7 +396,11 @@
           "mirrorOf": "zh-tw"
         }
       ],
-      "caseRepo": "https://github.com/zcqiand/aspnetcore-book"
+      "caseRepo": "https://github.com/zcqiand/aspnetcore-book",
+      "caseRepos": [
+        { "url": "https://github.com/zcqiand/lab-management-system-aspnetcore", "label": { "en": "Lab management system — real multi-tenant project", "zh": "实验室管理系统——真实多租户项目" } },
+        { "url": "https://github.com/zcqiand/saas-identity-platform-aspnetcore", "label": { "en": "SaaS identity platform — real production project", "zh": "SaaS 身份认证平台——真实生产项目" } }
+      ]
     },
     {
       "slug": "pi",
