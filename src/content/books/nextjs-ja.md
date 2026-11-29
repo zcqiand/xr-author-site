@@ -5,9 +5,10 @@
   "title": "Next.js 入門からプロジェクト実践へ",
   "subtitle": "フルスタック Web 開発ガイド | Next.js 15.x と React 19.x ベース",
   "series": "frontend",
-  "asin": "B0HSPGGNGV",
+  "asin": "B0HFTPKRLG",
   "market": "co.jp",
-  "format": "paperback",
+  "format": "kindle",
+  "paperbackAsin": "B0HSPGGNGV",
   "onSale": true,
   "cover": "/covers/nextjs-ja.jpg",
   "description": "ここ数年、Web 開発の世界は大きな変化を遂げました。フロントエンドフレームワークは jQuery の時代から、Angular、Vue、React の台頭を経て、今では React がモダンな Web アプリケーションを構築するうえでの主流な選択肢となっています。 しかし、React それ自体は UI ライブラリにすぎません。それを本番レベルのアプリケーションに仕上げるには、多くの追加作業が必要になります。サーバーサイドレンダリング、ルーティング管理、コード分割、画像最適化、ビルドツールの設定……これらの作業は時間がかかるうえ、開発者にはフルスタックの知識が求められます。 Next.js は、まさにこの問題を解決するために生まれました。 Next.",
@@ -63,4 +64,4 @@
 
 (Detailed page content is filled in the content batch.)
 
-Buy: https://www.amazon.co.jp/dp/B0HSPGGNGV
+Buy: https://www.amazon.co.jp/dp/B0HFTPKRLG

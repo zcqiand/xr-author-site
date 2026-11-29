@@ -1,4 +1,9 @@
 {
+  "spring-boot-zh-tw": {
+    "title": "Spring Boot 從入門到專案實踐",
+    "subtitle": "掌握 Spring Boot 3.x + Java 21企業級開發：從自動配置到生產級多租戶架構",
+    "source": "knowledge-suite xr-know-006/01书籍封面.md（simp->trad），用户 2026-11-27 指定改源"
+  },
   "ai-agents-zh-tw": {
     "title": "AI智慧體從入門到專案實踐",
     "subtitle": "基於 LangChain + LangGraph 的生產級 AI 應用開發指南"
@@ -83,10 +88,10 @@
     "title": "Ruby從入門到專案實踐",
     "subtitle": "兩個真實專案，從零基礎到生產級 Rails 工程"
   },
-  "spring-boot-zh-tw": {
-    "title": "Spring Boot 從入門到專案實踐",
-    "subtitle": "掌握 Spring Boot 3.x + Java 21企業級開發：從自動配置到生產級多租戶架構",
-    "source": "knowledge-suite xr-know-006/01书籍封面.md（simp->trad），用户 2026-11-27 指定改源"
+  "spring-boot-en": {
+    "title": "Spring Boot: From Getting Started to Production Projects",
+    "subtitle": "Mastering Enterprise Development with Spring Boot 3.x + Java 21: From Auto-Configuration to Production-Grade Multi-Tenant Architecture",
+    "source": "KDP 后台面板全文（Amazon live 页 productTitle 自身带 ... 截断），用户 2026-11-29 dump"
   },
   "swift-zh-tw": {
     "title": "Swift從入門到專案實踐",

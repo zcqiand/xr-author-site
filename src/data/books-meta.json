@@ -184,19 +184,19 @@
       "editions": [
         {
           "lang": "en",
-          "asin": "B0HSPF7JX4",
+          "asin": "B0HKLXF1VQ",
           "market": "com",
           "subdir": "en",
           "onSale": true,
-          "format": "paperback"
+          "paperbackAsin": "B0HSPF7JX4"
         },
         {
           "lang": "ja",
-          "asin": "B0HSPGGNGV",
+          "asin": "B0HFTPKRLG",
           "market": "co.jp",
           "subdir": "ja",
           "onSale": true,
-          "format": "paperback"
+          "paperbackAsin": "B0HSPGGNGV"
         },
         {
           "lang": "zh-tw",
@@ -225,6 +225,14 @@
       "series": "backend",
       "sourceDir": "xr-know-006",
       "editions": [
+        {
+          "lang": "en",
+          "asin": "B0HT7YKRNQ",
+          "market": "com",
+          "subdir": "en",
+          "onSale": true,
+          "format": "paperback"
+        },
         {
           "lang": "zh-tw",
           "asin": "B0H3Y8YPWK",

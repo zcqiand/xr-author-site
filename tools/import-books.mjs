@@ -60,7 +60,7 @@ function fieldIn(md, keywords) {
 const TITLE_KEYS = ['书名', '書名', 'タイトル', 'Title', '標題', '書籍タイトル'];
 const SUBTITLE_KEYS = ['副标题', '副標題', 'サブタイトル', 'Subtitle'];
 
-/** 目录：`#` 标题 = part，`-/*` 列表项 = 章节名 */
+/** 目录：`#` 标题 = part，`-/*` 列表项 = 章节名；EN 源还有表格形态（| Chapter N | Title | ...）取第 2 列 */
 function parseToc(md) {
   const sections = [];
   let current = null;
@@ -75,6 +75,14 @@ function parseToc(md) {
     const item = line.match(/^\s*[-*]\s+(.+)/);
     if (item && current) {
       current.items.push(item[1].replace(/\*\*/g, '').trim());
+      continue;
+    }
+    // 表格行：| Chapter 1 | Title | ... | → 取第 2 列章节名；第 1 列必须像章节枚举
+    // （防统计/分布类汇总表误吞——react 繁中源实咬 | 統計 | 42 | 这类行）
+    const cells = line.split('|').map((c) => c.trim());
+    const chapterCol = /^(chapter|ch\.?)\s*\d+|^第\s*[\d一二三四五六七八九十百]+\s*章|^\d+\s*[.：:）)]/i;
+    if (current && cells.length >= 4 && chapterCol.test(cells[1]) && cells[2] && !/^[-: ]*$/.test(cells[2])) {
+      current.items.push(cells[2].replace(/\*\*/g, '').trim());
     }
   }
   return sections.filter((s) => s.items.length > 0).map((s) => ({ part: s.part || '', items: s.items }));

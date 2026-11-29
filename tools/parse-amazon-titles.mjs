@@ -64,10 +64,22 @@ function splitTitle(full, seriesId, lang) {
 }
 
 const out = {};
+// 保护源合并：带 source 注记的条目（真源=知识库/KDP 面板，用户裁定不重抓）免冲——
+// 重写整体 JSON 但保留这些键（2026-11-29 实咬：全量重写曾冲掉 spring-boot-zh-tw 保护源）
+const prev = existsSync(OUT) ? JSON.parse(readFileSync(OUT, 'utf8')) : {};
+for (const [k, v] of Object.entries(prev)) {
+  if (v?.source) out[k] = v;
+}
+const LANGS = ['en', 'ja', 'zh-tw', 'zh-cn']; // slug 本身含连字符，末段盲切会把 zh-tw 切成 zh/tw——按已知 lang 后缀匹配
 for (const file of readdirSync(TMP).filter((f) => f.endsWith('.html'))) {
   const key = file.replace(/\.html$/, ''); // <slug>-<lang>
-  const [slug, lang] = key.split(/-(?=[^-]*$)/); // 末段为 lang
-  const book = bookBySlug[slug];
+  const lang = LANGS.find((l) => key.endsWith(`-${l}`));
+  const slug = lang ? key.slice(0, -(lang.length + 1)) : null;
+  const book = slug ? bookBySlug[slug] : null;
+  if (!book || !lang) {
+    console.log(`${key}: unknown slug, skipped`); // 非 listing 垃圾文件防误吞
+    continue;
+  }
   const html = readFileSync(join(TMP, file), 'utf8');
   const m = html.match(/id="productTitle"[^>]*>\s*([\s\S]*?)\s*</);
   if (!m || !m[1].trim()) {
