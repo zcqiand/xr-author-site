@@ -43,6 +43,14 @@
     "title": "Kotlin 從入門到專案實踐",
     "subtitle": "Kotlin 2.4（K2 編譯器）+ Ktor 3 全路徑教程，從零基礎到雙企業級案例倉"
   },
+  "nextjs-en": {
+    "title": "Next.js: From Beginner to Project Practice",
+    "subtitle": "Full-Stack Web Development Guide | Based on Next.js 15.x and React 19.x"
+  },
+  "nextjs-ja": {
+    "title": "Next.js 入門からプロジェクト実践へ",
+    "subtitle": "フルスタック Web 開発ガイド | Next.js 15.x と React 19.x ベース"
+  },
   "nextjs-zh-tw": {
     "title": "Next.js 從入門到專案實戰",
     "subtitle": "全棧 Web 開發指南 | 基於 Next.js 15.x 與 React 19.x"

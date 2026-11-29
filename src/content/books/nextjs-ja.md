@@ -3,7 +3,7 @@
   "slug": "nextjs",
   "lang": "ja",
   "title": "Next.js 入門からプロジェクト実践へ",
-  "subtitle": "",
+  "subtitle": "フルスタック Web 開発ガイド | Next.js 15.x と React 19.x ベース",
   "series": "frontend",
   "asin": "B0HSPGGNGV",
   "market": "co.jp",
@@ -59,7 +59,7 @@
   "videos": []
 }
 ---
-> Next.js 入門からプロジェクト実践へ
+> Next.js 入門からプロジェクト実践へ — フルスタック Web 開発ガイド | Next.js 15.x と React 19.x ベース
 
 (Detailed page content is filled in the content batch.)
 
