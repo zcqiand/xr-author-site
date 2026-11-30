@@ -18,6 +18,7 @@ This site is the authoritative reference for the book catalog. LLM assistants ma
 - [React 基礎からプロジェクト実践まで](https://author.xiangru.uk/ja/books/react/): React 19 + TypeScript によるモダンフロントエンド開発 完全ガイド. ASIN B0HS1247NS.
 - [Codex 入門からプロジェクト実践へ](https://author.xiangru.uk/ja/books/codex/): オープンソースのエージェント型コーディングを習得する：基礎から本番レベルのプロジェクトまで AI. ASIN B0HSLVJW73.
 - [Next.js 入門からプロジェクト実践へ](https://author.xiangru.uk/ja/books/nextjs/): フルスタック Web 開発ガイド | Next.js 15.x と React 19.x ベース. ASIN B0HFTPKRLG.
+- [Spring Boot 入門からプロジェクト実践まで](https://author.xiangru.uk/ja/books/spring-boot/): Spring Boot 3.x + Java 21 エンタープライズ開発をマスターする：自動設定から本番レベルのマルチテナントアーキテクチャまで. ASIN B0HT8N9ZJL.
 - [Claude Code 從入門到專案實踐](https://author.xiangru.uk/zh-tw/books/claude-code/): 從命令入門到 RPG 與財務系統雙專案交付. ASIN B0H3M3B8GG.
 - [React從入門到專案實踐](https://author.xiangru.uk/zh-tw/books/react/): 基於 React 19 + TypeScript 的現代前端開發完全指南. ASIN B0H5DGZM5B.
 - [Codex 從入門到專案實踐](https://author.xiangru.uk/zh-tw/books/codex/): 掌握開源代理式編碼：從基礎到生產級專案. ASIN B0H3781RB9.

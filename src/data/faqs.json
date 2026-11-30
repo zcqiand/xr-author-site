@@ -360,6 +360,24 @@
         "question": "Does it help with backend interview prep?",
         "answer": "Yes — high-frequency topics like auto-configuration internals, transactions, caching, and security are explained from the source-code perspective."
       }
+    ],
+    "ja": [
+      {
+        "question": "この Spring Boot 本はどのバージョンを扱いますか？",
+        "answer": "Spring Boot 3.x + Java 21。自動設定の仕組みから、本番レベルのマルチテナントアーキテクチャまでを解説します。"
+      },
+      {
+        "question": "Java の基礎はどのくらい必要ですか？",
+        "answer": "Java の構文とオブジェクト指向の基礎があれば十分です。仮想スレッドなど本書で使う新機能は専用の解説があります。"
+      },
+      {
+        "question": "マルチテナント構成は実践ベースですか？",
+        "answer": "実践です。データ分離、テナントコンテキスト、テスト戦略といった本番級のマルチテナancyを実プロジェクトの中で完全に実装します。"
+      },
+      {
+        "question": "バックエンド面接対策になりますか？",
+        "answer": "なります。自動設定の仕組み、トランザクション、キャッシュ、セキュリティなど頻出トピックをソースコードの視点から解説します。"
+      }
     ]
   },
   "postgresql": {

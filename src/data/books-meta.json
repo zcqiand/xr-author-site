@@ -234,6 +234,14 @@
           "format": "paperback"
         },
         {
+          "lang": "ja",
+          "asin": "B0HT8N9ZJL",
+          "market": "co.jp",
+          "subdir": "ja",
+          "onSale": true,
+          "format": "paperback"
+        },
+        {
           "lang": "zh-tw",
           "asin": "B0H3Y8YPWK",
           "market": "com",

@@ -8,6 +8,7 @@
   "asin": "B0HT7YKRNQ",
   "market": "com",
   "format": "paperback",
+  "buyLinks": [],
   "onSale": true,
   "cover": "/covers/spring-boot-en.jpg",
   "description": "In 2024, on an enterprise project, we needed to migrate a traditional Spring MVC application to Spring Boot 3.x step by step.",

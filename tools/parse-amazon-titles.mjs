@@ -86,6 +86,10 @@ for (const file of readdirSync(TMP).filter((f) => f.endsWith('.html'))) {
     console.log(`${key}: no productTitle, skipped`);
     continue;
   }
+  if (out[key]) {
+    console.log(`${key}: protected source, kept`); // 保护源不被在架解析覆盖
+    continue;
+  }
   out[key] = splitTitle(m[1], book?.series, lang);
   console.log(`${key}: ${out[key].title} | ${out[key].subtitle}`);
 }
