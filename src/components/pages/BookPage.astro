@@ -32,6 +32,7 @@ const name = authorData.name[lang as keyof typeof authorData.name] as string;
 const buyUrl = amazonUrl(d.asin, d.market);
 const isPaperback = d.format === 'paperback';
 const pbUrl = d.paperbackAsin ? amazonUrl(d.paperbackAsin, d.market) : '';
+const buyLinks = d.buyLinks ?? []; // 非 Amazon 渠道（天猫/京东）：有此字段则 Amazon 购买逻辑整体让位
 const title = `${d.title} — ${ui.siteName}`;
 const description = d.description || d.subtitle || d.title;
 
@@ -52,8 +53,10 @@ const bookSchema = {
   description,
   author: personSchema,
   inLanguage: hreflangCode[lang],
-  bookFormat: isPaperback ? 'https://schema.org/Paperback' : 'https://schema.org/EBook',
-  url: buyUrl,
+  bookFormat: buyLinks.length > 0
+    ? 'https://schema.org/Paperback'
+    : isPaperback ? 'https://schema.org/Paperback' : 'https://schema.org/EBook',
+  url: buyLinks[0]?.url ?? buyUrl,
   image: d.cover ? new URL(d.cover, SITE_URL).href : undefined,
   publisher: { '@type': 'Organization', name: 'Independently published' },
 };
@@ -77,8 +80,12 @@ const jsonLd = faqSchema ? [bookSchema, faqSchema, personSchema] : [bookSchema, 
     <h1>{d.title}</h1>
     {d.subtitle && <p class="muted"><strong>{d.subtitle}</strong></p>}
     <p>
-      <a class="btn" href={buyUrl} rel="noopener">{isPaperback ? ui.buyPaperback : ui.buy}</a>
-      {pbUrl && !isPaperback && (
+      {buyLinks.length > 0 ? (
+        buyLinks.map((l) => <a class="btn" href={l.url} rel="noopener">{l.label}</a>)
+      ) : (
+        <a class="btn" href={buyUrl} rel="noopener">{isPaperback ? ui.buyPaperback : ui.buy}</a>
+      )}
+      {buyLinks.length === 0 && pbUrl && !isPaperback && (
         <a class="btn btn-secondary" href={pbUrl} rel="noopener">{ui.buyPaperback}</a>
       )}
       {d.onSale === false && <p class="muted">{ui.zhCnNote}</p>}

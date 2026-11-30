@@ -311,6 +311,27 @@
       ]
     },
     {
+      "slug": "harness-engineering",
+      "series": "ai-agents",
+      "sourceDir": "xr-know-005",
+      "editions": [
+        {
+          "lang": "zh-cn",
+          "asin": "",
+          "market": "com",
+          "subdir": "",
+          "onSale": true,
+          "format": "paperback",
+          "buyLinks": [
+            { "label": "天猫购书", "url": "https://detail.tmall.com/item.htm?id=1102475233548&skuId=6160687352199" },
+            { "label": "京东购书", "url": "https://item.jd.com/10239858650948.html" }
+          ]
+        }
+      ],
+      "caseRepo": "https://github.com/zcqiand/claudecode-harness-book",
+      "videos": []
+    },
+    {
       "slug": "vue",
       "series": "frontend",
       "sourceDir": "xr-know-011",

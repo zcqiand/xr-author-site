@@ -481,5 +481,25 @@
         "answer": "各章代碼清單可運行，案例配套 GitHub 代碼倉庫（github.com/zcqiand/ai-agent-book）全部開源。"
       }
     ]
+  },
+  "harness-engineering": {
+    "zh-cn": [
+      {
+        "question": "这本书讲什么？",
+        "answer": "系统阐述「AI Agent = 模型（Model）+ 工程化能力（Harness）」工程公式：围绕 Claude Code 讲透上下文治理、权限边界、Agent Loop、多代理协作与成本控制，把「抽卡式交互」变成「可控输出」。"
+      },
+      {
+        "question": "和纯 Prompt 教程有什么区别？",
+        "answer": "教的不是提示词技巧，而是工程化使用 AI 的方法论：书中用同一段 Prompt 在「裸 API 调用」与「完整 Harness」两种环境下做对比实验，用数据展示工程化能力的价值。"
+      },
+      {
+        "question": "实战项目有哪些？",
+        "answer": "三大递进式案例：文字冒险 RPG 游戏（Python 标准库）、生产级财务报销流程系统（Java 21 + Spring Boot 3.3 + React 18 + PostgreSQL 16）、AI 学习辅导多智能体系统，全部完整可运行。"
+      },
+      {
+        "question": "需要什么基础？",
+        "answer": "具备 Python 编程基础即可；面向大学生就业群体与转型程序员，也适合想在团队与企业环境中规模化、低成本用好 Claude Code 的工程师。"
+      }
+    ]
   }
 }

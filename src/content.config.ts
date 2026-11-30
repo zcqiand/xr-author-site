@@ -44,6 +44,8 @@ const books = defineCollection({
     format: z.enum(['kindle', 'paperback']).default('kindle'),
     /** 同书纸书版 ASIN（kindle 版附挂第二购买链接，仅 EN/JA 有纸书） */
     paperbackAsin: z.string().optional(),
+    /** 非 Amazon 渠道购买链接（天猫/京东等；有此字段时 Amazon 购买逻辑整体让位） */
+    buyLinks: z.array(z.object({ label: z.string(), url: z.string() })).default([]),
     onSale: z.boolean(),
     /** zh-cn 无在架 listing 时指向的版本语言 */
     mirrorOf: z.string().optional(),

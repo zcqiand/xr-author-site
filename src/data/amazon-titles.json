@@ -100,5 +100,10 @@
   "vue-zh-tw": {
     "title": "Vue從入門到專案實踐",
     "subtitle": "Vue 3.5 × TypeScript 全程 —— 零基礎走完從文法到兩個企業級實戰"
+  },
+  "harness-engineering-zh-cn": {
+    "title": "Harness工程：围绕 Claude Code 构建可靠系统",
+    "subtitle": "AI Agent = 模型（Model）+ 工程化能力（Harness） | 从「抽卡式交互」到「可控输出」的实战方法论",
+    "source": "清华社《Harness工程》纸书，readme-intro 权威全名；非 Amazon 渠道（天猫/京东），非在架抓取产物"
   }
 }

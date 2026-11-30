@@ -222,6 +222,7 @@ for (const book of meta.books) {
       market: ed.market,
       format: ed.format || 'kindle',
       paperbackAsin: ed.paperbackAsin,
+      buyLinks: ed.buyLinks || [],
       onSale: ed.onSale,
       cover: hasCover ? coverRel : '',
       description: stubsOnly ? '' : parseDescription(forewordMd || ''),
@@ -298,7 +299,8 @@ function parseTopicFrontmatter(src) {
 function bookLine(slug, lang) {
   const fm = parseEntryFile(slug, lang);
   if (!fm) return null;
-  const tail = fm.onSale ? ` ASIN ${fm.asin}.` : '';
+  // buyLinks 书（天猫/京东渠道）无 ASIN，尾注省略
+  const tail = fm.onSale && fm.asin ? ` ASIN ${fm.asin}.` : '';
   const desc = fm.subtitle || fm.title;
   return `- [${fm.title}](${SITE}${lang === 'en' ? '' : `/${lang}`}/books/${slug}/): ${desc}.${tail}`;
 }
@@ -318,6 +320,13 @@ const llms = [
   '### Other language editions',
   '',
   ...['ja', 'zh-tw'].flatMap((lang) => meta.books.map((b) => bookLine(b.slug, lang)).filter(Boolean)),
+  '',
+  '### Simplified Chinese editions (mainland China)',
+  '',
+  ...meta.books
+    .map((b) => parseEntryFile(b.slug, 'zh-cn'))
+    .filter((fm) => fm?.onSale)
+    .map((fm) => `- [${fm.title}](${SITE}/zh-cn/books/${fm.slug}/): ${fm.subtitle || fm.title}.`),
   '',
   '## Guides',
   '',
