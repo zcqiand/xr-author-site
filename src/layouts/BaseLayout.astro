@@ -29,6 +29,9 @@ const alternates = locales.map((l) => ({
   href: new URL(langPath(l, path), SITE_URL).href,
 }));
 const xDefault = new URL(path, SITE_URL).href;
+// Cloudflare Web Analytics：token 放 .env（PUBLIC_CF_ANALYTICS_TOKEN），留空则不注入脚本
+const cfAnalyticsToken = import.meta.env.PUBLIC_CF_ANALYTICS_TOKEN ?? '';
+const cfBeacon = cfAnalyticsToken ? JSON.stringify({ token: cfAnalyticsToken }) : '';
 ---
 <!doctype html>
 <html lang={htmlLang[lang]}>
@@ -48,6 +51,9 @@ const xDefault = new URL(path, SITE_URL).href;
     <meta property="og:site_name" content={ui.siteName} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {cfBeacon && (
+      <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={cfBeacon} />
+    )}
   </head>
   <body>
     <header>

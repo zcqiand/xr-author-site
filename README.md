@@ -41,3 +41,10 @@ npm run build
 
 首启流量校准：在架标题重抓 `curl 循环（见 tools/parse-amazon-titles.mjs 头注）→ node tools/parse-amazon-titles.mjs → npm run import:books`。
 
+## 访问统计（Cloudflare Web Analytics）
+
+- 实现：`src/layouts/BaseLayout.astro` head 注入 beacon，token 从 `.env` 的 `PUBLIC_CF_ANALYTICS_TOKEN` 读，**留空则不注入**（构建产物零 JS，行为与从前一致）
+- 接入：`cp .env.example .env` → dash.cloudflare.com → Analytics & Logs → Web Analytics → Add a site（填 `author.xiangru.uk`）→ 把拿到的 token 填进 `.env` → 重新 build+deploy
+- 验收：上线后访问任意页，DevTools Network 见 `beacon.min.js` 200；Cloudflare 面板「已接收数据」点亮
+- 看什么：Referrers 报表盯 `chatgpt.com` / `perplexity.ai` / `gemini.google.com` / `copilot.microsoft.com` / `duckduckgo.com` / `claude.ai`——出现即坐实 AI 引用导流；referrer 口径天然低估（复制链接/隐私模式记 Direct），Direct 突增也值得核对
+
