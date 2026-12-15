@@ -9,6 +9,7 @@
   "market": "co.jp",
   "format": "kindle",
   "paperbackAsin": "B0HSPGGNGV",
+  "buyLinks": [],
   "onSale": true,
   "cover": "/covers/nextjs-ja.jpg",
   "description": "ここ数年、Web 開発の世界は大きな変化を遂げました。フロントエンドフレームワークは jQuery の時代から、Angular、Vue、React の台頭を経て、今では React がモダンな Web アプリケーションを構築するうえでの主流な選択肢となっています。 しかし、React それ自体は UI ライブラリにすぎません。それを本番レベルのアプリケーションに仕上げるには、多くの追加作業が必要になります。サーバーサイドレンダリング、ルーティング管理、コード分割、画像最適化、ビルドツールの設定……これらの作業は時間がかかるうえ、開発者にはフルスタックの知識が求められます。 Next.js は、まさにこの問題を解決するために生まれました。 Next.",

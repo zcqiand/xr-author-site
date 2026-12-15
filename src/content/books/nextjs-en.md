@@ -9,6 +9,7 @@
   "market": "com",
   "format": "kindle",
   "paperbackAsin": "B0HSPF7JX4",
+  "buyLinks": [],
   "onSale": true,
   "cover": "/covers/nextjs-en.jpg",
   "description": "Over the past few years, web development has changed dramatically. Frontend frameworks have come a long way from the early jQuery era, through the rise of Angular, Vue, and React — and today React has become the mainstream choice for building modern web applications. React itself, however, is only a UI library.",

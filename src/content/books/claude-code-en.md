@@ -9,6 +9,7 @@
   "market": "com",
   "format": "kindle",
   "paperbackAsin": "B0HQC28Q2P",
+  "buyLinks": [],
   "onSale": true,
   "cover": "/covers/claude-code-en.jpg",
   "description": "I am delighted to introduce this book, which will help you master project development in collaboration with Claude Code and become a truly effective agentic coding practitioner.",

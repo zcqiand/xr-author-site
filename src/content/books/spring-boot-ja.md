@@ -5,9 +5,10 @@
   "title": "Spring Boot 入門からプロジェクト実践まで",
   "subtitle": "Spring Boot 3.x + Java 21 エンタープライズ開発をマスターする：自動設定から本番レベルのマルチテナントアーキテクチャまで",
   "series": "backend",
-  "asin": "B0HT8N9ZJL",
+  "asin": "B0HV1FYV69",
   "market": "co.jp",
-  "format": "paperback",
+  "format": "kindle",
+  "paperbackAsin": "B0HT8N9ZJL",
   "buyLinks": [],
   "onSale": true,
   "cover": "/covers/spring-boot-ja.jpg",
@@ -138,4 +139,4 @@
 
 (Detailed page content is filled in the content batch.)
 
-Buy: https://www.amazon.co.jp/dp/B0HT8N9ZJL
+Buy: https://www.amazon.co.jp/dp/B0HV1FYV69

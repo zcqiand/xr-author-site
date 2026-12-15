@@ -5,9 +5,10 @@
   "title": "Spring Boot: From Getting Started to Production Projects",
   "subtitle": "Mastering Enterprise Development with Spring Boot 3.x + Java 21: From Auto-Configuration to Production-Grade Multi-Tenant Architecture",
   "series": "backend",
-  "asin": "B0HT7YKRNQ",
+  "asin": "B0HTRWW4MD",
   "market": "com",
-  "format": "paperback",
+  "format": "kindle",
+  "paperbackAsin": "B0HT7YKRNQ",
   "buyLinks": [],
   "onSale": true,
   "cover": "/covers/spring-boot-en.jpg",
@@ -138,4 +139,4 @@
 
 (Detailed page content is filled in the content batch.)
 
-Buy: https://www.amazon.com/dp/B0HT7YKRNQ
+Buy: https://www.amazon.com/dp/B0HTRWW4MD
