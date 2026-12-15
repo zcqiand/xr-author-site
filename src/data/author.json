@@ -1,5 +1,5 @@
 {
-  "$comment": "作者实体数据（GEO 作者锚点）。sameAs=矩阵推广接线：GitHub/YouTube/Bilibili/Amazon 作者页，待 URL 后填入；Person.sameAs 让引擎合并四处实体。",
+  "$comment": "作者实体数据（GEO 作者锚点）。sameAs=矩阵推广接线：Amazon 作者页/GitHub/YouTube/Bilibili/博客园/掘金；Person.sameAs 让引擎合并多处实体。",
   "name": {
     "en": "Xiangru Nanrong",
     "ja": "南栄相如（Xiangru Nanrong）",
@@ -10,7 +10,9 @@
     "https://www.amazon.com/author/xiangru",
     "https://github.com/zcqiand",
     "https://www.youtube.com/@nanrongxiangru",
-    "https://space.bilibili.com/405073645"
+    "https://space.bilibili.com/405073645",
+    "https://www.cnblogs.com/zcqiand",
+    "https://juejin.cn/user/791260440299687"
   ],
   "bio": {
     "en": "Xiangru Nanrong is an independent technical author on Amazon Kindle. He writes practical, project-driven books on AI coding agents and modern software engineering — from Claude Code and OpenAI Codex to React, Spring Boot, PostgreSQL, and beyond. Every book in his catalog walks from first principles to a real, runnable project: no toy examples, no abandoned half-demos. The AI & Agentic Development series teaches engineers to deliver complete projects *with* an AI agent — specification, implementation, review, and deployment — while the frontend and backend series cover the full modern stack in the same two-projects-per-book format. Books are published in English, Japanese, and Traditional Chinese editions.",
