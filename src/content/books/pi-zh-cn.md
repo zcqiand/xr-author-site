@@ -4,7 +4,7 @@
   "lang": "zh-cn",
   "title": "Pi 從入門到專案實踐: 用開源 Pi 走通‘用→改→嵌’",
   "subtitle": "從終端 AI 程式設計日常，到定製擴充套件、嵌入生產與 CI，雙真實全棧倉收官",
-  "series": "backend",
+  "series": "ai-agents",
   "asin": "B0HNN6NKXX",
   "market": "com",
   "format": "kindle",
